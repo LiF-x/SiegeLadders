@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "SiegeLadders",
   "name": "SiegeLadders",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Adds siege ladders for assault gameplay.",
   "authors": [
     "lif-x community"
