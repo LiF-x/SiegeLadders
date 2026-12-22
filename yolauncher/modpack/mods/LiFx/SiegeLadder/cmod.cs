@@ -16,8 +16,15 @@ if (!isObject(LiFxSiegeLadder))
 package LiFxSiegeLadder
 {
   function LiFxSiegeLadder::setup() {
+    LiFx::registerCallback($LiFx::hooks::onDatablockLoad, RegisterCarryImages, LiFxSiegeLadder);
     LiFx::registerCallback($LiFx::hooks::onMaterialsLoad, RegisterMaterials, LiFxSiegeLadder);
     LiFx::registerCallback($LiFx::hooks::onDatablockLoad, PlayerDatablock, LiFxSiegeLadder);
+  }
+  // Movable object types' carried-object images, declared without ids so they stay out of
+  // the client's shared 40-id range (976-1015). Generated: see carryImages.cs.
+  function LiFxSiegeLadder::RegisterCarryImages()
+  {
+    LiFx::loadRecursivelyInFolder("yolauncher/modpack/mods/LiFx/SiegeLadder", "carryImages.cs");
   }
 /*
   function LiFxSiegeLadder::RegisterPlayerDatablock() {
